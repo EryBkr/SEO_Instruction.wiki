@@ -28,3 +28,8 @@
 * Kesintiler
 > > 1. Sık sık kesintiye uğramak çok negatif bir etki yaratabilir
 > > 2. Hosting sık sık bakıma giriyorsa ya da saldırıya uğruyorsa bu negatif bir etki yaratacaktır.(Sitemizin offline olduğu zamanlar bildirim almak istersek https://www.downnotifier.com/ adresinden kayıt işlemi yapabiliriz)
+# Analytics ve Search Console
+### Sitemizin trafik ve kelime analiziyle ilgili önemli veriler toplar.Başlangıçta yapılması önerilir
+https://analytics.google.com/ adresinden hesap eklememiz gerekmektedir. Ardından bizlere verdiği Javascript kodunu sitemizin head tag ları arasına eklememiz gerekmektedir.
+
+Google ile aramızda ki iletişimi sağlayan uygulama Google Search Console (https://search.google.com/) dur. Robot.txt dosyasından tutunda bir çok işlemi buradan hallederiz. Hangi kelimeden ne kadar tıklama aldığımızı buradan öğrenebiliriz (Google Analytics aracılığıyla Search Console kaydımızı doğrulayabiliriz).Özellik ekle diyerek sitemizi ekleyebiliriz. Google Analytics ile doğrulayarak kullanmaya devam edebiliriz.
