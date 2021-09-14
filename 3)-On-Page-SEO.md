@@ -90,3 +90,23 @@ _Örnek:_` <title> Çiçek Siparişi - Hemen Çiçek Gönder | Site İsmi </titl
 * Bu içerikler sayfaya özeldir
 * `<meta property="og:title" content="Title Here"/>` şeklinde kullanılır. [Bu siteyi kullanabiliriz](https://webcode.tools/generators/open-graph)
 * `<meta name="twitter:card" value="example"/>` şeklinde twitter özelinde kullanılabilir
+
+# HTTP Durum Kodları
+* `200 `Başarılı
+* `301 `Taşındı
+* `302 `Geçici Taşınma
+* `404 `Bulunamadı
+* `500 `Sunucu Hatası
+* `503 `Kullanım Dışı
+
+# Rich Snippets & Schema
+## Google Sonuç Tipleri
+### Zengin Cevapler
+Örneğin Saat Kaç arama sonuçlarında direkt saati verir
+### Bilgilendiri Grafikler
+Sorduğumuz sorulara Google sayfaya yönlendirmeden cevap verebilir
+### Zengin Sonuçlar
+Site içeriğiyle ilgili detaylı açıklama Google da gözükebilir (Ürünün Yıldızı gibi)
+Güncel Haberler,BreadCrumb lar, Kullanıcı yorumları ya da ürün rating'i, şirket bilgisi,etkinlik,
+### Featured Snippet
+Siteye ait ekstra linklerin arama sonuçlarının altında çıkması (sitenin diğer sayfalarına giden URL olabilir)
