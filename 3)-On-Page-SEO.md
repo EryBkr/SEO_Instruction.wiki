@@ -74,7 +74,7 @@ _Örnek:_` <title> Çiçek Siparişi - Hemen Çiçek Gönder | Site İsmi </titl
 * `User-agent: *` bütün botlar sitemizi tarayabilir , `Disallow: url` bu url i tarama `Allow : url` bu adresi tarayabilirsiniz
 
 # Canonical URL
-* Google Botlarına orjinal sayfamızın hangisi olduğunu belirtmemizi sağlar
+* Google Botlarına orjinal sayfamızın hangisi olduğunu belirtmemizi sağlar. Google kopya içerikleri sevmez.
 * `<link rel="canonocal" href="mysite.com" />` şeklinde kullanılır. Sayfanın orjinal halini temsil eden linki burada belirtmiş olduk
 
 # Geçersiz URL Kaldırma
@@ -106,7 +106,24 @@ _Örnek:_` <title> Çiçek Siparişi - Hemen Çiçek Gönder | Site İsmi </titl
 ### Bilgilendiri Grafikler
 Sorduğumuz sorulara Google sayfaya yönlendirmeden cevap verebilir
 ### Zengin Sonuçlar
-Site içeriğiyle ilgili detaylı açıklama Google da gözükebilir (Ürünün Yıldızı gibi)
-Güncel Haberler,BreadCrumb lar, Kullanıcı yorumları ya da ürün rating'i, şirket bilgisi,etkinlik,
+* Site içeriğiyle ilgili detaylı açıklama Google da gözükebilir (Ürünün Yıldızı gibi)
+* Güncel Haberler,BreadCrumb lar, Kullanıcı yorumları ya da ürün rating'i, şirket bilgisi,etkinlik,SSS,arama çubuğu
+* [Schema.org a uygun çalışmalar yapabilmek için](schema.org), sayfamıza ekleyeceğim script ile bunu gerçekleştirebiliriz.
+* [Uygulama için bu sayfayı da kontrol edebiliriz](https://technicalseo.com/tools/schema-markup-generator)
 ### Featured Snippet
 Siteye ait ekstra linklerin arama sonuçlarının altında çıkması (sitenin diğer sayfalarına giden URL olabilir)
+
+# Featured Position
+* Tablo,paragraf ve liste tipinde karşımıza çıkarlar
+* Google arama sonuçlarında sitemizin linkinin yanında veya üstünde  içerik ile ilgili ekstra açıklamalar olur
+* Bu konu Google nın insiyatifine kalmıştır yapabileceğimiz pek bir çalışma yoktur.
+
+# AMP Uygulama
+* Amaç mobil kullanıcılar için performans (açılış hızı) sağlamaktır
+* Öncelikle [bu sayfada ki](https://www.ampproject.org/docs/get_started/create) yönergelerin yapılması gerekiyor
+* Yapılan işlemlerin [bu sayfadan](https://search.google.com/search-console/amp) test edilmesi gerekiyor
+* `<link rel="amphtml" href="amp url"/>` ile yönlendirme yapılması gerekiyor. (Eski versiyon linki **_Canonical_** ile belirtmemiz gerekiyor)
+* Search Console a gidip URL denetim aracı fonsiyonunu kullanarak sayfamızı güncellememiz gerekiyor.Yeni url Sitemap a eklenmeli.
+* Search Console dan AMP linkine giderek AMP olarak eklenmiş sayfalarımızı görüntüleyebiliriz
+
+# Uluslararası SEO
