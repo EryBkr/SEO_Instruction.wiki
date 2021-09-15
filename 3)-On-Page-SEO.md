@@ -127,3 +127,9 @@ Siteye ait ekstra linklerin arama sonuçlarının altında çıkması (sitenin d
 * Search Console dan AMP linkine giderek AMP olarak eklenmiş sayfalarımızı görüntüleyebiliriz
 
 # Uluslararası SEO
+* `<link rel="alternate" hreflang="tr" href="site.com"/>` sayfanın Türkçe versiyonu,`<link rel="alternate" hreflang="en" href="site.com/en/"/>` İngilizce versiyonu
+* Birçok dile ait sayfalar mevcut ise örneğin Türkçe sayfanın head etiketi içerisinde diğer dillere yönlendiren link etiketleri olmalıdır (Yoksa kopya sayfa muamelesi görebilir)
+* Önerilen URL yapısı _**site.com/de/**_ veya **_site.com/tr/_** gibi (Makale vs gibi seo uyumlu linklerde yine dile yönelik çevrim (translate) yapılmalıdır)
+* Title-Descriptin-Keyword-Resim Alt ve title etikletler,menüler yerelleştirilmelidir
+* Lokal IP adresleri kullanmak bir avantajdır (Nereye hizmet vereceksiniz ?)
+* Backlink özelinde de yerel backlink eklenmesi gerekiyor
